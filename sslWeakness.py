@@ -52,3 +52,5 @@ if(randGuessTime < rangeGuessTime):
 else: 
     diff = randGuessTime - rangeGuessTime
     print("Range Guess was faster at ", diff, " !")
+
+# And from here we can throw it into another loop, demonstrating which guess type gets luckier, and showing how sometimes you can get lucky immediately. 
